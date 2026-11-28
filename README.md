@@ -90,7 +90,3 @@ This project demonstrates practical Data Analytics skills using Power BI, includ
 ## 👨‍💻 Author
 **Sujal Jadhav**
 GitHub:https://github.com/sujal-jadhav99
-
-* `Mobile_Sales_Dashboard.png` – Dashboard screenshot.
-
-Add your actual dataset file too, if you are allowed to share it. This will make your project portfolio more professional and easier for recruiters to review.
